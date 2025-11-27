@@ -1,0 +1,27 @@
+# @title 1. Install Dependencies for BlurSafe Pro (Cleaned)
+# 1. Install System Tools (Required for Video Audio & PDF conversion)
+!apt-get update
+!apt-get install -y ffmpeg poppler-utils
+
+# 2. Install Python Libraries
+# Core & UI
+!pip install streamlit opencv-python-headless numpy pillow streamlit-image-coordinates streamlit-option-menu
+
+# AI Vision & OCR (YOLO + EasyOCR)
+!pip install ultralytics easyocr
+
+# PDF & Privacy (PDF handling + PII detection + Dummy Data)
+!pip install pdf2image presidio-analyzer presidio-anonymizer faker
+
+# 3. Download NLP Model
+# Required for Presidio to detect Names, Phones, etc.
+!python -m spacy download en_core_web_lg
+
+# 4. Install Tunnel (To run Streamlit in Colab)
+!npm install localtunnel
+
+
+
+"""
+all the necessary install
+"""
