@@ -290,7 +290,7 @@ def process_video_pipeline(input_path, output_path, conf, intensity, callback):
 # ==============================
 with st.sidebar:
     st.title(f"{Config.APP_ICON} Blursafe")
-    st.caption("Enterprise Privacy Solution")
+    st.caption(" Privacy Solution")
     
     selected_opt = option_menu(
         menu_title=None,
